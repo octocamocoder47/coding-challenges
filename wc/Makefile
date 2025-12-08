@@ -1,9 +1,9 @@
 
 build:
-	@go build -o ./bin/main
+	@go build -buildvcs=false -o ./bin/main
 
 run: build
-	@./bin.main
+	@./bin/main
 
 test1: build
 	@./bin/main -l test.txt
